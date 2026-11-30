@@ -107,7 +107,8 @@ const HeroSection = () => {
                     <Box
                         position="relative"
                         w="full"
-                        h={{ base: '450px', md: '650px' }}
+                        aspectRatio={3 / 4}
+                        maxH="650px"
                         borderRadius="2xl"
                         overflow="hidden"
                         boxShadow="2xl"
@@ -115,7 +116,7 @@ const HeroSection = () => {
                         <Image 
                             src="/images/photo_accueil.jpeg"
                             alt="Bella Beauty Sab - Formations et prestations en lissage"
-                            objectFit="cover"
+                            objectFit="contain"
                             w="100%"
                             h="100%"
                             fallback={
