@@ -21,9 +21,7 @@ export interface FormationCardProps {
 
 export interface FormationsHeroContent {
   title: string;
-  description: {
-    text: string;
-  }[];
+  description: readonly FormationDescriptionLine[];
 }
 
 export interface FormationsHeroProps {

@@ -22,6 +22,7 @@ const oldStandardTT = Old_Standard_TT({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://bellabeautysab.fr"),
   title: 'Bella Beauty - Formation & Prestations Lissage',
   description: 'Formations professionnelles et prestations de lissage brésilien, botox capillaire et soins capillaires de qualité.',
   icons: {
