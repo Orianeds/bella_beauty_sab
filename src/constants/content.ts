@@ -108,6 +108,7 @@ export const trainingContent = {
   description:
     'Je propose des formations complètes et certifiantes pour vous transmettre mon expertise.',
   highlights: [
+    'Formations financées par le CPF',
     'Formation théorique et pratique',
     'Certification professionnelle',
     'Suivi personnalisé après formation',
@@ -858,10 +859,10 @@ export const formationsPageContent = {
       title: "Formation Lissage & Soin botox capillaire",
       duration: "1 jour (présentiel)",
       price: {
-        withKit: "800 €",
-        withoutKit: "600 €",
+        withKit: "900 €",
+        withoutKit: "700 €",
         kitDescription: "Kit inclus : 1L de lissage + lisseur professionnel",
-        paymentInfo: "Paiement en plusieurs fois possible",
+        paymentInfo: "Paiement en plusieurs fois possible, Pour un paiement avec CPF, tarif sur devis",
       },
       description: [
         { text: "Jour 1 :", center: true },
@@ -889,7 +890,7 @@ export const formationsPageContent = {
       price: {
         withoutKit: "450 €",
         kitDescription: "Les produits pour démarrer votre activité ne sont pas fournis",
-        paymentInfo: null,
+        paymentInfo: "Pour un paiement avec CPF, tarif sur devis",
       },
       description: 
         "Formation complète pour maîtriser le réhaussement de cils et la teinture. Apprentissage théorique et pratique (sur modèle) avec accompagnement personnalisé.",
@@ -901,7 +902,7 @@ export const formationsPageContent = {
       price: {
         withoutKit: "450 €",
         kitDescription: "Les produits pour démarrer votre activité ne sont pas fournis",
-        paymentInfo: null,
+        paymentInfo: "Pour un paiement avec CPF, tarif sur devis",
       },
       description: 
         "Formation complète pour maîtriser le browlift. Apprentissage théorique et pratique (sur modèle) avec accompagnement personnalisé.",

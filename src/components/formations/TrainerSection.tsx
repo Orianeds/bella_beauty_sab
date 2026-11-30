@@ -29,6 +29,9 @@ export function TrainerSection({ content }: TrainerSectionProps) {
           <Text fontSize="lg" color="gray.700" lineHeight="tall" fontFamily="heading" >
             Numéro NDA : {content.ndaNumber}
           </Text>
+          <Text fontSize="2xl" fontWeight={"bold"} color="gray.700" lineHeight="tall" fontFamily="heading" >
+            FORMATIONS FINANCEES PAR LE CPF
+          </Text>
         </VStack>
       </Container>
     </Box>

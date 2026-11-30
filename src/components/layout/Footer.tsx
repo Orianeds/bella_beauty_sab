@@ -148,6 +148,11 @@ const Footer = () => {
                 </Flex>
             </Box>
 
+            <Text fontWeight="bold" textTransform="uppercase" fontSize="xl" align="center" marginBottom={"4"}>
+                            Formations financées par le CPF
+            </Text>
+
+
             <Divider borderColor="whiteAlpha.300" />
 
             {/* Section légale */}
